@@ -6,7 +6,7 @@ WordPress plugin by [Carlos Martínez Romero](https://profiles.wordpress.org/car
 
 ## Recovery status
 
-Original published source recovered. Functional, security and compatibility audit pending.
+Original source preserved on main. Maintenance candidate on fix/maintenance-2026-12; see the collection validation report.
 
 Published version recorded on 2026-12-17: 1.0.0.
 
@@ -16,11 +16,10 @@ Active installations shown by WordPress.org: 100+ (public lower bound; not an ex
 
 Read AGENTS.md before modifying this repository. Preserve existing option names and upgrade compatibility. Keep development history on GitHub and publish validated releases to WordPress.org through SVN.
 
-The existing published PHP and readme.txt have not been modified during repository setup. Compatibility has not yet been retested.
+Maintenance changes are prepared separately from the original import. WordPress.org publication remains pending release checks. Functional regressions passed on WordPress 6.8.13/PHP 8.3.37 and WordPress 7.2/PHP 8.4.28.
 
 Development files must be excluded from a release package; .distignore is a packaging input and does not by itself filter a manually uploaded package.
 
 ## Historical implementation
 
-The preserved implementation displays stored password hashes in the Users table. Its design requires security review before reuse or promotion. This recovery does not endorse that behavior.
-
+The owner explicitly chose to retain the stored-hash display feature on 2026-12-17. This candidate keeps that behavior and corrects the label, translations, missing-user handling and metadata. No real account hashes are included in test reports.

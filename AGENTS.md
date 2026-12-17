@@ -6,7 +6,7 @@ Read README.md and readme.txt before changes. Scope is this plugin only.
 - Check git status and preserve user changes.
 - Use an isolated WordPress test site, never a customer site.
 - Review permissions, nonces, input validation, contextual escaping, PHP compatibility and direct access guards.
-- Do not expose password hashes, personal information or credentials in code, logs or exports.
+- Owner decision on 2026-12-17: retain the existing stored-password-hash display feature in the Users table. Do not copy real account hashes to logs, reports or exports. Do not redesign that feature without a new owner instruction.
 - Internationalize using the exact plugin slug as text domain; preserve placeholders and plural forms.
 - Do not claim compatibility or passing tests without running relevant checks.
 - Review interactions with other plugins when changing shared WordPress constants.

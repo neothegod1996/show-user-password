@@ -1,19 +1,19 @@
 === Show User Password ===
 Contributors: carlosmr96
 Donate link: https://www.paypal.me/carlosmr96/5
-Tags: show, display, user, password, field, md5
+Tags: show, display, user, password, field
 Requires at least: 4.0
-Tested up to: 6.1.1
-Stable tag: 4.3
+Tested up to: 7.2
+Stable tag: 1.0.1
 Requires PHP: 5.2.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-This plugin shows the password field (with MD5 Encryption) in the table of the Users section in the WordPress dashboard.
+This plugin shows the stored password hash in the table of the Users section in the WordPress dashboard.
 
 == Description ==
 
-“Show User Password” is a small plugin that displays the password field (with MD5 Encryption) to the table of the users section in the WordPress dashboard. It will be added as a column with the other data of each user.
+“Show User Password” is a small plugin that displays the stored password hash to the table of the users section in the WordPress dashboard. It will be added as a column with the other data of each user.
 
 == Installation ==
 
@@ -37,14 +37,21 @@ The Plugin can be installed in two ways.
 
 This plugin will start working as soon as you activate it. There is no need to configure it.
 
-= Where can I see the passwords (MD5) of the users? =
+= Where can I see the stored password hashes of the users? =
 
 To see the Passwords of the users you have to go to WordPress dashboard and then click on ‘Users’
 
 == Changelog ==
 
+= 1.0.1 =
+* Maintenance candidate: validation, compatibility handling, accessibility, translations and release metadata.
+
+
 == Upgrade Notice ==
 
 == Features ==
 
-* Displays the user password at Users table
+* Displays the stored password hash in the Users table
+== Maintenance notes ==
+
+This version is a maintenance candidate pending validation before publication.
